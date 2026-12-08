@@ -30,6 +30,9 @@ brew untap audichuang/tap && brew tap audichuang/tap
 | **snip-sync** | `brew install --cask audichuang/tap/snip-sync` | Clipboard snippet sync (desktop). arm64 + Intel. |
 | **orca-fork** | `brew install --cask audichuang/tap/orca-fork` | Personal fork of the Orca IDE (installs as `Orca Fork.app`, CLI `orca-fork`). Apple Silicon only. Shares settings with the official Orca; run one at a time. |
 | **codexbar-mobile** | `brew install --cask audichuang/tap/codexbar-mobile` | CodexBar Mac companion with iCloud sync to the iPhone app, from [audichuang/CodexBar-Mobile](https://github.com/audichuang/CodexBar-Mobile). Apple Silicon only. Notarized. |
+| **buhocleaner** | `brew install --cask audichuang/tap/buhocleaner` | Third-party app with no homebrew/cask entry; updates itself via Sparkle. |
+| **command-code** | `brew install --cask audichuang/tap/command-code` | Third-party app with no homebrew/cask entry; updates itself. Apple Silicon only. |
+| **facet** | `brew install --cask audichuang/tap/facet` | Third-party browser with no homebrew/cask entry; updates itself. macOS 26+. |
 
 ### MDFlux (quick start)
 
