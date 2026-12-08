@@ -3,8 +3,7 @@ cask "facet" do
   sha256 "d5adab37d08c8f0ecd113ea85f56d1f0f3e0cb4473d2dbfb54770476dc49ed44"
 
   # The release repo is private; this endpoint redirects to its signed asset URL.
-  url "https://panes-ai.vercel.app/api/v1/download?file=Facet.zip&tag=v#{version}",
-      verified: "panes-ai.vercel.app/api/v1/"
+  url "https://panes-ai.vercel.app/api/v1/download?file=Facet.zip&tag=v#{version}"
   name "Facet"
   desc "Web browser"
   homepage "https://panes.ai/"
