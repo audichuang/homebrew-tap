@@ -1,6 +1,6 @@
 cask "openidea-fork" do
-  version "0.1.59-fork.2"
-  sha256 "65f0ab1dea507247979f765cda7b4a516959ce34ddc35b6728bde607dfb73653"
+  version "0.1.59-fork.3"
+  sha256 "e683d447ca862bec9b40231f2d70acbae436b55486d3f08db4c3023b2d1632fd"
 
   url "https://github.com/audichuang/openidea/releases/download/v#{version}/openidea-fork-macos-arm64.dmg"
   name "OpenIDEA Fork"
