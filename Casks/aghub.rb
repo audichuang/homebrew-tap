@@ -1,6 +1,6 @@
 cask "aghub" do
-  version "2.44.2"
-  sha256 "8cd67feaca56aa8319d14dc0e41e2796816be3db1be612ed1c2ffe0fd5f1ba4b"
+  version "2.44.3"
+  sha256 "b1b99dca398245b3abe65f92ebc83e61fa7570b957e774ca3fc93ecbb9baa63f"
 
   url "https://github.com/audichuang/aghub/releases/download/v#{version}/aghub_#{version}_aarch64.dmg"
   name "aghub"
