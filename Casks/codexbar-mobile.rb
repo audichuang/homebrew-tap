@@ -1,6 +1,6 @@
 cask "codexbar-mobile" do
-  version "0.87.0.1-mobile.3.6.0-audi.1"
-  sha256 "bb0f2a15a888f714c58bb649abc60fe26e92da66c2e30197508072751fb5f63c"
+  version "0.87.0.2-mobile.3.7.0-audi.1"
+  sha256 "3dc58cf726787b817e76fdbee0e60c25cd29ec35060c4b6467429ad0c6169a2f"
 
   url "https://github.com/audichuang/CodexBar-Mobile/releases/download/v#{version}/CodexBar-#{version}.zip"
   name "CodexBar Mobile Mac Companion"
