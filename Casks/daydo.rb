@@ -1,6 +1,6 @@
 cask "daydo" do
-  version "0.1.0.667"
-  sha256 "d6bf1fc35d988b3670b011b1dcbcff52af99c103dfaa08519a7c2617457faf07"
+  version "0.1.0.672"
+  sha256 "034a9710e53cedb9bc081323ad3fc8721214d7f13e5c6dbb2da1fd0918133dcd"
 
   url "https://github.com/audichuang/daydo/releases/download/mac-v#{version}/DayDo-#{version}.zip"
   name "DayDo"
