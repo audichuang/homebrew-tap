@@ -62,6 +62,7 @@ Project: [audichuang/mdflux](https://github.com/audichuang/mdflux) · Tap source
 | Formula | Install | Notes |
 |---------|---------|--------|
 | **aghub-cli** | `brew install audichuang/tap/aghub-cli` | aghub CLI (macOS arm/Intel, Linux x86_64). |
+| **agentbutler** | `brew install audichuang/tap/agentbutler` | AgentButler CLI, the Go build of aghub; can be installed next to `aghub-cli` (macOS and Linux, arm64 + x86_64). From [audichuang/agentbutler](https://github.com/audichuang/agentbutler). |
 | **aionui-dev** | `brew install audichuang/tap/aionui-dev` | AionUi AppImage (Linux x86_64 only; on macOS use the cask). |
 | **snip-cli** | `brew install audichuang/tap/snip-cli` | `snip` CLI (macOS arm/Intel, Linux x86_64). |
 
