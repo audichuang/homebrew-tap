@@ -1,28 +1,28 @@
 class Agentbutler < Formula
   desc "Manage the skills, MCP servers and plugins of AI coding agents"
   homepage "https://github.com/audichuang/agentbutler"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/audichuang/agentbutler/releases/download/v#{version}/agentbutler-aarch64-apple-darwin.tar.gz"
-      sha256 "b9a37f69d5c736d9806b6fb2bcdeb2b02f64ad20cc251d9f7f5a3d68ba0cf10a"
+      sha256 "276b4bed8701dc2763b59be9e178135c3ad5e07157b5c3daf4bb524b26940545"
     end
     on_intel do
       url "https://github.com/audichuang/agentbutler/releases/download/v#{version}/agentbutler-x86_64-apple-darwin.tar.gz"
-      sha256 "dcf09465fe0bd782427277efdb628f017f50a3c6dccfd1dc255220a5cfcd1baa"
+      sha256 "7d45957bd0291bb7081d27a583cd7de768b98526ce6b007312ce8ef9ae9ff7fb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/audichuang/agentbutler/releases/download/v#{version}/agentbutler-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8b84874e83e8bb666e93da67b41e2d21e524d7f4b7ab11ab161cafecb4d30020"
+      sha256 "03dcd378e052015280e63792bd635accb8e5edcea3ac97a7c336afff00a91a65"
     end
     on_intel do
       url "https://github.com/audichuang/agentbutler/releases/download/v#{version}/agentbutler-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "22f974caee882e3a21bb257c77faf2f1ae981f940cbe686ea3dd191c9811ca9c"
+      sha256 "c951c84f25d188b8fe527fb3c24c3146870717f165ee0bbd619a20ccaf4e8946"
     end
   end
 
