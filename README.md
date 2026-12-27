@@ -24,6 +24,7 @@ brew untap audichuang/tap && brew tap audichuang/tap
 | Cask | Install | Notes |
 |------|---------|--------|
 | **mdflux** | `brew install --cask audichuang/tap/mdflux` | Convert documents → clean Markdown. **Apple Silicon only** (`arm64`). Updated on stable `v*` tags from [audichuang/mdflux](https://github.com/audichuang/mdflux). |
+| **agentbutler-app** | `brew install --cask audichuang/tap/agentbutler-app` | AgentButler desktop app; the command is the formula `agentbutler`. **Apple Silicon only** (`arm64`). From [audichuang/agentbutler](https://github.com/audichuang/agentbutler). |
 | **aghub** | `brew install --cask audichuang/tap/aghub` | AI coding agent config manager (desktop). arm64 + Intel. |
 | **skills-hub** | `brew install --cask audichuang/tap/skills-hub` | Manage / sync AI coding skills. arm64 + Intel. |
 | **aionui-dev** | `brew install --cask audichuang/tap/aionui-dev` | AionUi personal dev build. Apple Silicon only. |
