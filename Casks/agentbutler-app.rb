@@ -1,6 +1,6 @@
 cask "agentbutler-app" do
-  version "0.1.8"
-  sha256 "a068d58daf9ea9331a16f05447a4b5d0c282d5b2633d1c4320eeb7ab2e30406b"
+  version "0.1.9"
+  sha256 "048c6810e6ef53b0ff069c3ecd811dffeb2244fffba973e2085c6cf947461a7c"
 
   url "https://github.com/audichuang/agentbutler/releases/download/v#{version}/AgentButler_#{version}_aarch64.dmg"
   name "AgentButler"
