@@ -66,6 +66,7 @@ Project: [audichuang/mdflux](https://github.com/audichuang/mdflux) · Tap source
 | **agentbutler** | `brew install audichuang/tap/agentbutler` | AgentButler CLI, the Go build of aghub; can be installed next to `aghub-cli` (macOS and Linux, arm64 + x86_64). From [audichuang/agentbutler](https://github.com/audichuang/agentbutler). |
 | **aionui-dev** | `brew install audichuang/tap/aionui-dev` | AionUi AppImage (Linux x86_64 only; on macOS use the cask). |
 | **snip-cli** | `brew install audichuang/tap/snip-cli` | `snip` CLI (macOS arm/Intel, Linux x86_64). |
+| **tailremote** | `brew install audichuang/tap/tailremote` | Third-party remote desktop host, [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) (Linux x86_64 only). Repackages the upstream `.deb`; bumped daily by `update-tailremote.yml`. |
 
 ## Upgrade everything from this tap
 

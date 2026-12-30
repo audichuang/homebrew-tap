@@ -1,0 +1,38 @@
+name: Update TailRemote Formula
+
+on:
+  schedule:
+    - cron: "17 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Bump to the latest upstream release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          release="$(gh api repos/LewisOrton/tailremote/releases/latest)"
+          tag="$(jq -r .tag_name <<<"$release")"
+          [[ "$tag" =~ ^v[0-9]+(\.[0-9]+)+$ ]] || { echo "::error::unexpected tag: $tag"; exit 1; }
+          version="${tag#v}"
+          deb="tailremote_${version}_amd64.deb"
+          sha="$(jq -r --arg n "$deb" '.assets[] | select(.name == $n) | .digest' <<<"$release" | sed 's/^sha256://')"
+          [[ "$sha" =~ ^[0-9a-f]{64}$ ]] || { echo "::error::missing sha256 for $deb"; exit 1; }
+
+          sed -i -E \
+            -e "s|^  url \".*\"|  url \"https://github.com/LewisOrton/tailremote/releases/download/${tag}/${deb}\"|" \
+            -e "s|^  sha256 \".*\"|  sha256 \"${sha}\"|" \
+            Formula/tailremote.rb
+          git diff --quiet && { echo "Already at $version"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -am "tailremote $version"
+          git push
